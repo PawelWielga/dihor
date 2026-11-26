@@ -789,7 +789,7 @@ ol {
 
 .about-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   gap: 28px;
   align-items: start;
 }
@@ -828,6 +828,7 @@ ol {
 }
 
 .readme p {
+  max-width: 82ch;
   color: var(--text);
 }
 
@@ -850,7 +851,9 @@ ol {
 
 .about-side {
   display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 28px;
+  align-items: stretch;
 }
 
 /* git log — historia zatrudnienia */
@@ -975,7 +978,7 @@ ol {
 }
 
 @media (max-width: 920px) {
-  .about-grid {
+  .about-side {
     grid-template-columns: 1fr;
   }
 }
