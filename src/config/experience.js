@@ -1,7 +1,7 @@
 // Początek kariery zawodowej w .NET (rok, miesiąc 1-12).
 // Z tej daty liczone są "lata doświadczenia" wyświetlane na stronie.
 // Plik nie importuje niczego z przeglądarki - korzysta z niego też vite.config.js.
-export const CAREER_START = { year: 2017, month: 4 };
+export const CAREER_START = { year: 2016, month: 5 };
 
 /** Liczba pełnych lat od CAREER_START do podanej daty (domyślnie: dziś). */
 export function getExperienceYears(now = new Date()) {
