@@ -1,13 +1,12 @@
 {
-  "name": "app",
+  "name": "pawelwielga-portfolio",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "homepage": "https://pawelwielga.dihor.pl",
   "scripts": {
     "dev": "vite",
-    "build": "npm run check:encoding && vite build && node ./scripts/generate-sitemap.mjs",
-    "postbuild": "node ./scripts/generate-sitemap.mjs",
+    "build": "npm run check:encoding && node ./scripts/generate-sitemap.mjs && vite build",
     "generate:sitemap": "node ./scripts/generate-sitemap.mjs",
     "check:encoding": "node ./scripts/check-encoding.mjs",
     "lint": "npm run check:encoding && eslint .",

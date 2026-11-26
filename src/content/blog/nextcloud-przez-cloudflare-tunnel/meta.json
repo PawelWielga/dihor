@@ -5,5 +5,6 @@
   "date": "2025-07-05",
   "dateISO": "2025-07-05",
   "tags": ["self-hosting", "cloudflare", "nextcloud", "tunnel", "docker", "linux"],
-  "thumbnail": "thumbnail.png"
+  "thumbnail": "thumbnail.jpg",
+  "excerpt": "Jak wystawić Nextcloud do internetu przez Cloudflare Tunnel - bez publicznego IP i bez otwierania portów na routerze. Instalacja cloudflared, tunel jako usługa systemd, Nextcloud w Dockerze i trusted_domains."
 }

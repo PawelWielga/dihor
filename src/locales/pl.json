@@ -1,79 +1,103 @@
 {
   "nav": {
-    "home": "Strona główna",
-    "about": "O mnie",
-    "projects": "Projekty",
-    "blog": "Blog",
-    "contact": "Kontakt"
-  },
-  "home": {
-    "seoDescription": "Witaj na portfolio i blogu Pawła Wielgi - .NET Developera i Software Engineera."
+    "about": "o-mnie",
+    "projects": "projekty",
+    "blog": "blog",
+    "contact": "kontakt",
+    "menuOpen": "Otwórz menu",
+    "menuClose": "Zamknij menu",
+    "language": "Język strony",
+    "skip": "Przejdź do treści",
+    "home": "Strona główna"
   },
   "hero": {
-    "tagline": "Tworzę potężne rozwiązania .NET",
-    "subtitle": "Inżynier oprogramowania z ponad 8-letnim doświadczeniem w technologii .NET. Specjalizuję się w aplikacjach desktopowych, webowych i mobilnych dla przemysłu, bankowości oraz rozwiązań konsumenckich.",
-    "viewWork": "Zobacz projekty",
-    "getInTouch": "Kontakt",
-    "underConstruction": "Strona w budowie - część treści to tylko wypełniacz.",
-    "statsLabel": "Najważniejsze informacje zawodowe",
-    "stats": {
-      "experience": {
-        "value": "8+",
-        "label": "lat w .NET"
-      },
-      "focus": {
-        "value": "Desktop / Web / Mobile",
-        "label": "tworzenie aplikacji"
-      },
-      "domains": {
-        "value": "Przemysł / Bankowość / Consumer",
-        "label": "obszary produktowe"
-      }
-    }
+    "badge": "obecnie: APN Promise",
+    "role": ".NET Developer & Software Engineer",
+    "lead": "Od ponad 8 lat tworzę aplikacje desktopowe, webowe i mobilne w .NET - dla druku 3D, bankowości i sektora publicznego. Lubię czysty kod, przemyślaną architekturę i porządne refaktoryzacje.",
+    "ctaProjects": "./projekty",
+    "ctaContact": "./kontakt",
+    "terminalTitle": "pawel@dihor: ~",
+    "whoamiOut": "Paweł Wielga - .NET Developer",
+    "profileCmd": "cat ./profil.txt",
+    "profileOut1": "8+ lat w .NET · desktop / web / mobile",
+    "profileOut2": "C# · WPF · Blazor · ASP.NET · Angular · SQL",
+    "lsCmd": "ls ./doswiadczenie",
+    "statusCmd": "git status",
+    "statusOut": "On branch main - nothing to commit, working tree clean"
   },
   "about": {
     "title": "O mnie",
-    "subtitle": ".NET Developer",
+    "comment": "// README.md",
+    "readmeTitle": "Cześć, jestem Paweł",
     "paragraph1": "Jestem .NET Developerem z ponad 8-letnim doświadczeniem w projektowaniu i tworzeniu aplikacji desktopowych, webowych oraz mobilnych. Pracowałem przy złożonych systemach dla przemysłu, bankowości, sektora publicznego oraz przy aplikacjach konsumenckich.",
     "paragraph2": "W pracy dużą wagę przykładam do jakości kodu, czytelnej architektury i wydajności aplikacji. Lubię analizować istniejące systemy, porządkować kod, upraszczać rozwiązania i refaktoryzować je tak, aby były łatwiejsze w utrzymaniu oraz dalszym rozwoju.",
-    "paragraph3": "Swoje doświadczenie rozwijałem m.in. w Zortrax S.A., gdzie tworzyłem oprogramowanie dla branży druku 3D, w tym platformy Z-SUITE oraz Zortrax inCloud. Następnie, we współpracy z 7N, realizowałem projekty dla mBanku. Ten etap zakończyłem w czerwcu 2025 roku. Od lipca 2025 pracuję w APN Promise, rozwijając oprogramowanie oferowane przez firmę oraz współtworząc rozwiązania dla sektora publicznego.",
-    "commercialSkills": "Komercyjnie",
-    "homeSkills": "Projekty domowe",
-    "seoDescription": "O Pawle Wielga - doświadczonym .NET Developerze tworzącym aplikacje desktopowe, webowe i mobilne."
+    "paragraph3": "Doświadczenie zdobywałem m.in. w Zortrax S.A., gdzie tworzyłem oprogramowanie dla branży druku 3D, w tym Z-SUITE i Zortrax inCloud. Następnie, we współpracy z 7N, realizowałem projekty dla mBanku. Od lipca 2025 pracuję w APN Promise, rozwijając oprogramowanie firmy i współtworząc rozwiązania dla sektora publicznego.",
+    "gitlogTitle": "git log --career",
+    "stackTitle": "stack.json",
+    "tabCommercial": "komercyjnie",
+    "tabHome": "po godzinach",
+    "present": "obecnie"
   },
   "projects": {
     "title": "Projekty",
-    "commercial": "Projekty komercyjne",
-    "home": "Projekty domowe",
-    "actions": {
-      "details": "Opis projektu",
-      "product": "Przejdź do produktu"
-    },
-    "seoDescription": "Wybrane projekty komercyjne i domowe Pawła Wielgi (.NET, React, DevOps, HomeLab)."
+    "comment": "// ls -la ./projects",
+    "filterAll": "wszystkie",
+    "filterCommercial": "komercyjne",
+    "filterHome": "domowe",
+    "details": "szczegóły",
+    "product": "otwórz",
+    "homeDir": "home",
+    "empty": "Brak projektów w tej kategorii."
   },
   "blog": {
-    "back": "Powrót do bloga",
-    "latest": "Najnowsze wpisy",
-    "readMore": "Czytaj więcej",
-    "empty": "Brak wpisów. Zajrzyj ponownie wkrótce.",
-    "seoDescription": "Artykuły i notatki Pawła Wielgi o software engineeringu, .NET, DevOps i home-labie."
+    "title": "Blog",
+    "comment": "// notatki z pracy i homelabu",
+    "note": "// Moje osobiste notatki - bazują na własnym doświadczeniu i ciągłej nauce.",
+    "all": "wszystkie wpisy",
+    "back": "cd ../blog",
+    "latest": "Inne wpisy",
+    "empty": "Brak wpisów. Zajrzyj wkrótce.",
+    "readingTime": "{{count}} min czytania",
+    "seoDescription": "Artykuły i notatki Pawła Wielgi o software engineeringu, .NET, DevOps i homelabie."
+  },
+  "contact": {
+    "sectionTitle": "Kontakt",
+    "title": "Zbudujmy razem",
+    "titleAccent": "coś solidnego.",
+    "lead": "Masz projekt, pytanie albo po prostu chcesz porozmawiać o .NET? Najszybciej złapiesz mnie przez LinkedIn.",
+    "terminalTitle": "contact.sh",
+    "cmd": "./contact.sh --list"
   },
   "footer": {
-    "cta": "Zbudujmy razem coś solidnego",
-    "summary": "Doświadczony w aplikacjach przemysłowych, bankowych i konsumenckich. Pomagam dowozić przemyślane rozwiązania .NET, które są czytelne, stabilne i gotowe do rozwoju.",
-    "getInTouch": "Skontaktuj się"
+    "rights": "Paweł Wielga",
+    "built": "React + Vite"
+  },
+  "home": {
+    "seoDescription": "Portfolio i blog Pawła Wielgi - .NET Developera z ponad 8-letnim doświadczeniem w aplikacjach desktopowych, webowych i mobilnych."
   },
   "projectDetails": {
-    "backToHome": "Powrót na stronę główną",
-    "backToProjects": "Powrót do projektów",
-    "notFound": "Nie znaleziono projektu"
-  },
-  "notFound": {
-    "message": "Ups! Strona, której szukasz, nie istnieje.",
-    "goHome": "Przejdź do strony głównej"
+    "back": "cd ../projekty",
+    "notFound": "Nie znaleziono projektu",
+    "notFoundMessage": "Projekt, którego szukasz, nie istnieje.",
+    "stack": "Stack",
+    "openProduct": "Otwórz produkt"
   },
   "blogPost": {
     "notFound": "Nie znaleziono wpisu",
     "notFoundMessage": "Wpis, którego szukasz, nie istnieje."
-  }
+  },
+  "notFound": {
+    "title": "404",
+    "error": "Nie ma takiego pliku ani katalogu",
+    "message": "Ta strona nie istnieje albo została przeniesiona.",
+    "goHome": "cd ~",
+    "goBlog": "cd ~/blog",
+    "seoDescription": "Strona nie istnieje."
+  },
+  "error": {
+    "title": "Coś poszło nie tak",
+    "message": "Wystąpił nieoczekiwany błąd. Spróbuj odświeżyć stronę.",
+    "goHome": "cd ~"
+  },
+  "scrollTop": "Przewiń do góry"
 }

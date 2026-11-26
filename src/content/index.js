@@ -32,10 +32,13 @@ const projectMetaModules = import.meta.glob('./projects/*/meta.json', {
   import: 'default',
 });
 
-const projectAssetModules = import.meta.glob('./projects/**/*.{png,jpg,jpeg,webp,avif,svg,gif,pdf}', {
-  eager: true,
-  import: 'default',
-});
+const projectAssetModules = import.meta.glob(
+  './projects/**/*.{png,jpg,jpeg,webp,avif,svg,gif,pdf}',
+  {
+    eager: true,
+    import: 'default',
+  }
+);
 
 function getSlug(path, rootDir) {
   const match = path.match(new RegExp(`^\\.\\/${rootDir}\\/([^/]+)\\/`));
@@ -63,13 +66,16 @@ function joinRelativePath(baseDir, relPath) {
 
 function createAssetLookup(modules) {
   return Object.fromEntries(
-    Object.entries(modules).map(([modulePath, assetUrl]) => [normalizeModulePath(modulePath), assetUrl]),
+    Object.entries(modules).map(([modulePath, assetUrl]) => [
+      normalizeModulePath(modulePath),
+      assetUrl,
+    ])
   );
 }
 
 function createMetaLookup(modules, rootDir) {
   return Object.fromEntries(
-    Object.entries(modules).map(([path, meta]) => [getSlug(path, rootDir), meta || {}]),
+    Object.entries(modules).map(([path, meta]) => [getSlug(path, rootDir), meta || {}])
   );
 }
 
@@ -108,9 +114,7 @@ function rewriteRelativeMarkdownReferences(markdown, baseDir, assetLookup) {
 }
 
 function normalizeTags(value) {
-  return Array.isArray(value)
-    ? value.map((tag) => String(tag).trim()).filter(Boolean)
-    : [];
+  return Array.isArray(value) ? value.map((tag) => String(tag).trim()).filter(Boolean) : [];
 }
 
 const blogAssetLookup = createAssetLookup(blogAssetModules);
@@ -136,7 +140,11 @@ export const blogPosts = Object.entries(blogMarkdownModules)
       date: String(metadata.date || ''),
       dateISO: String(metadata.dateISO || metadata.date || ''),
       tags: normalizeTags(metadata.tags),
-      image: resolveLocalReference(metadata.thumbnail || metadata.image || '', baseDir, blogAssetLookup),
+      image: resolveLocalReference(
+        metadata.thumbnail || metadata.image || '',
+        baseDir,
+        blogAssetLookup
+      ),
       contentMarkdown: markdownBody,
       contentBlocks,
       excerpt: String(metadata.excerpt || extractExcerptFromBlocks(contentBlocks)),
@@ -165,4 +173,6 @@ export const projectDetails = Object.entries(projectMarkdownModules).map(([path,
   };
 });
 
-export const projectDetailsMap = Object.fromEntries(projectDetails.map((entry) => [entry.id, entry]));
+export const projectDetailsMap = Object.fromEntries(
+  projectDetails.map((entry) => [entry.id, entry])
+);

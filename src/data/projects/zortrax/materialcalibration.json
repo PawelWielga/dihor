@@ -6,9 +6,10 @@
   "title": "Material Calibration Tools",
   "description": "Desktop utilities for 3D printing material calibration with extensive parameter editing, toolpath previews, file comparison, and parameter history logging for enhanced material testing workflows.",
   "tech": ["C#", "Windows Forms", "WPF", "File Processing"],
-  "links": [
-    { "label": "Calibration", "icon": "fas fa-tools" },
-    { "label": "Analysis", "icon": "fas fa-microscope" }
-  ],
-  "hasDetails": false
+  "hasDetails": false,
+  "pl": {
+    "type": "Narzędzia desktopowe",
+    "title": "Narzędzia do kalibracji materiałów",
+    "description": "Narzędzia desktopowe do kalibracji materiałów do druku 3D: rozbudowana edycja parametrów, podgląd ścieżek, porównywanie plików i historia zmian parametrów."
+  }
 }

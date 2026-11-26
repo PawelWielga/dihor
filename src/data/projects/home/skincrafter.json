@@ -4,17 +4,12 @@
   "type": "Web Application",
   "title": "SkinCrafter - RPG-style Minecraft Skin Editor",
   "description": "An interactive web editor that lets users design and customize Minecraft character skins in real time.",
-  "tech": [
-    "TypeScript","React",
-    "Three.js",
-    "GitHub Actions"
-  ],
-  "links": [
-    { "label": "Web App", "icon": "fas fa-globe" },
-    { "label": "3D Editor", "icon": "fas fa-cube" }
-  ],
+  "tech": ["TypeScript", "React", "Three.js", "GitHub Actions"],
   "productUrl": "https://skincrafter.dihor.pl/",
-  "productLabel": "Przejdź do produktu",
-  "productIcon": "fas fa-external-link-alt",
-  "hasDetails": false
+  "hasDetails": false,
+  "pl": {
+    "type": "Aplikacja webowa",
+    "title": "SkinCrafter - edytor skinów Minecraft w stylu RPG",
+    "description": "Interaktywny edytor webowy do projektowania i modyfikowania skinów postaci Minecraft w czasie rzeczywistym, z podglądem 3D."
+  }
 }

@@ -14,11 +14,10 @@
   "category": "commercial",
   "type": "Web Application",
   "company": "Zortrax",
-  "links": [
-    {
-      "label": "Cloud",
-      "icon": "fas fa-cloud"
-    }
-  ],
-  "hasDetails": false
+  "hasDetails": false,
+  "pl": {
+    "type": "Aplikacja webowa",
+    "title": "Zortrax inCloud - zdalne zarządzanie drukarkami",
+    "description": "Aplikacja webowa do zdalnego zarządzania drukarkami 3D: monitoring stanu w czasie rzeczywistym, sterowanie zadaniami i zbieranie danych."
+  }
 }

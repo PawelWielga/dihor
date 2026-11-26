@@ -1,6 +1,7 @@
 /**
  * Simple sitemap generator for static gh-pages site.
- * - Includes core routes and visible blog posts from src/content/blog/<slug>/
+ * - Includes core routes, visible blog posts from src/content/blog/<slug>/
+ *   and project detail pages (src/content/projects/<id>/ or hasDetails in project JSON)
  * - Supports metadata in meta.json and optional frontmatter in index.md
  * - Writes to public/sitemap.xml
  */
@@ -15,7 +16,9 @@ const __dirname = dirname(__filename);
 const routes = ['/', '/blog'];
 
 function parseFrontmatter(rawContent) {
-  const normalized = String(rawContent || '').replace(/^\uFEFF/, '').replace(/\r\n/g, '\n');
+  const normalized = String(rawContent || '')
+    .replace(/^\uFEFF/, '')
+    .replace(/\r\n/g, '\n');
   if (!normalized.startsWith('---\n')) {
     return { frontmatter: {}, body: normalized.trim() };
   }
@@ -92,6 +95,35 @@ function loadBlogPosts() {
     .filter(Boolean);
 }
 
+function loadProjectDetailIds() {
+  const ids = new Set();
+
+  const contentDir = resolve(__dirname, '../src/content/projects');
+  if (existsSync(contentDir)) {
+    for (const name of readdirSync(contentDir)) {
+      if (existsSync(resolve(contentDir, name, 'index.md'))) {
+        ids.add(name);
+      }
+    }
+  }
+
+  const dataDir = resolve(__dirname, '../src/data/projects');
+  for (const group of readdirSync(dataDir)) {
+    const groupPath = resolve(dataDir, group);
+    if (!statSync(groupPath).isDirectory()) {
+      continue;
+    }
+    for (const file of readdirSync(groupPath).filter((entry) => entry.endsWith('.json'))) {
+      const project = readJsonIfExists(resolve(groupPath, file));
+      if (project.id && project.hasDetails) {
+        ids.add(String(project.id));
+      }
+    }
+  }
+
+  return Array.from(ids).sort();
+}
+
 function iso(dateStr) {
   try {
     const d = new Date(dateStr);
@@ -110,6 +142,10 @@ function generate() {
 
   posts.forEach((post) => {
     urls.add(`/blog/${post.id}`);
+  });
+
+  loadProjectDetailIds().forEach((id) => {
+    urls.add(`/project/${id}`);
   });
 
   const urlset = Array.from(urls).map((path) => {

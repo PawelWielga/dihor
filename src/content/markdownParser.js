@@ -1,5 +1,7 @@
 export function parseFrontmatter(rawContent) {
-  const normalized = String(rawContent || '').replace(/^\uFEFF/, '').replace(/\r\n/g, '\n');
+  const normalized = String(rawContent || '')
+    .replace(/^\uFEFF/, '')
+    .replace(/\r\n/g, '\n');
   if (!normalized.startsWith('---\n')) {
     return { frontmatter: {}, body: normalized.trim() };
   }
@@ -89,7 +91,9 @@ function stripQuotes(value) {
 }
 
 export function parseMarkdownToBlocks(markdown) {
-  const lines = String(markdown || '').replace(/\r\n/g, '\n').split('\n');
+  const lines = String(markdown || '')
+    .replace(/\r\n/g, '\n')
+    .split('\n');
   const blocks = [];
 
   let paragraphLines = [];
@@ -220,5 +224,3 @@ export function extractExcerptFromBlocks(blocks, maxLength = 180) {
 export function getPostTimestamp(entry) {
   return Date.parse(entry?.dateISO || entry?.date || 0) || 0;
 }
-
-

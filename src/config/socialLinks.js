@@ -1,26 +1,30 @@
-export const socialLinks = [
+import { CONTACT_EMAIL, GITHUB_URL, LINKEDIN_URL } from './site.js';
+
+const allLinks = [
   {
     id: 'github',
-    href: 'https://github.com/PawelWielga',
-    title: 'GitHub',
-    ariaLabel: 'GitHub profile (opens in new tab)',
-    icon: 'fab fa-github',
+    label: 'GitHub',
+    href: GITHUB_URL,
+    display: 'github.com/PawelWielga',
+    icon: 'github',
     external: true,
   },
   {
     id: 'linkedin',
-    href: 'https://www.linkedin.com/in/pawel-wielga/',
-    title: 'LinkedIn',
-    ariaLabel: 'LinkedIn profile (opens in new tab)',
-    icon: 'fab fa-linkedin',
+    label: 'LinkedIn',
+    href: LINKEDIN_URL,
+    display: 'linkedin.com/in/pawel-wielga',
+    icon: 'linkedin',
     external: true,
   },
   {
     id: 'email',
-    href: 'mailto:YOUR_EMAIL@gmail.com',
-    title: 'Email',
-    ariaLabel: 'Send email',
-    icon: 'fas fa-envelope',
+    label: 'E-mail',
+    href: CONTACT_EMAIL ? `mailto:${CONTACT_EMAIL}` : '',
+    display: CONTACT_EMAIL,
+    icon: 'mail',
     external: false,
   },
 ];
+
+export const socialLinks = allLinks.filter((link) => Boolean(link.href));

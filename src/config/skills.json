@@ -2,21 +2,11 @@
   "commercial": [
     {
       "class": "languages",
-      "skills": [
-        "C# .NET",
-        "C# .NET Core",
-        "JavaScript",
-        "T-SQL",
-        "TypeScript"
-      ]
+      "skills": ["C# .NET", "C# .NET Core", "JavaScript", "T-SQL", "TypeScript"]
     },
     {
       "class": "backend",
-      "skills": [
-        "Entity Framework",
-        "SignalR",
-        "Web API"
-      ]
+      "skills": ["Entity Framework", "SignalR", "Web API"]
     },
     {
       "class": "frontend",
@@ -34,94 +24,49 @@
     },
     {
       "class": "infrastructure",
-      "skills": [
-        "Docker",
-        "RabbitMQ"
-      ]
+      "skills": ["Docker", "RabbitMQ"]
     },
     {
       "class": "patterns",
-      "skills": [
-        "MVC",
-        "OOP"
-      ]
+      "skills": ["MVC", "OOP"]
     },
     {
       "class": "database",
-      "skills": [
-        "MariaDB",
-        "Microsoft SQL Server"
-      ]
+      "skills": ["MariaDB", "Microsoft SQL Server"]
     },
     {
       "class": "devops",
-      "skills": [
-        "Ansible",
-        "CI/CD",
-        "Jenkins",
-        "Octopus Deploy",
-        "TeamCity"
-      ]
+      "skills": ["Ansible", "CI/CD", "Jenkins", "Octopus Deploy", "TeamCity"]
     }
   ],
   "home": [
     {
       "class": "languages",
-      "skills": [
-        "C# .NET",
-        "C# .NET Core",
-        "JavaScript",
-        "TypeScript"
-      ]
+      "skills": ["C# .NET", "C# .NET Core", "JavaScript", "TypeScript"]
     },
     {
       "class": "backend",
-      "skills": [
-        "Entity Framework",
-        "Web API"
-      ]
+      "skills": ["Entity Framework", "Web API"]
     },
     {
       "class": "frontend",
-      "skills": [
-        ".NET MAUI",
-        "Angular",
-        "Blazor",
-        "React",
-        "SkiaSharp",
-        "Xamarin.Forms"
-      ]
+      "skills": [".NET MAUI", "Angular", "Blazor", "React", "SkiaSharp", "Xamarin.Forms"]
     },
     {
       "class": "infrastructure",
-      "skills": [
-        "Docker",
-        "Docker Compose",
-        "ProxMox"
-      ]
+      "skills": ["Docker", "Docker Compose", "ProxMox"]
     },
     {
       "class": "patterns",
-      "skills": [
-        "CQRS",
-        "MVC",
-        "MVVM",
-        "SPA"
-      ]
+      "skills": ["CQRS", "MVC", "MVVM", "SPA"]
     },
     {
       "class": "database",
-      "skills": [
-        "MongoDB",
-        "MySQL"
-      ]
+      "skills": ["MongoDB", "MySQL"]
     },
     {
       "class": "devops",
-      "skills": [
-        "GitHub Actions",
-        "TeamCity"
-      ]
+      "skills": ["GitHub Actions", "TeamCity"]
     }
   ]
 }

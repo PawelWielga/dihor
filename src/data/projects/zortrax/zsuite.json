@@ -6,11 +6,10 @@
   "category": "commercial",
   "type": "Desktop Application",
   "company": "Zortrax",
-  "links": [
-    {
-      "label": "3D Printing",
-      "icon": "fas fa-cube"
-    }
-  ],
-  "hasDetails": false
+  "hasDetails": false,
+  "pl": {
+    "type": "Aplikacja desktopowa",
+    "title": "Z-SUITE - oprogramowanie do druku 3D",
+    "description": "Aplikacja desktopowa z wbudowaną przeglądarką do wczytywania i edycji modeli 3D, wyboru ustawień druku, generowania podpór, slicingu i wyznaczania ścieżek narzędzia."
+  }
 }

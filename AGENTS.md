@@ -147,34 +147,49 @@ export default ComponentName;
 
 ### Key Files
 
-| File                     | Purpose                  |
-| ------------------------ | ------------------------ |
-| `src/App.jsx`            | Root with routing        |
-| `src/main.jsx`           | Entry point              |
-| `src/i18n.js`            | i18next configuration    |
-| `src/config/site.js`     | SITE_URL, AUTHOR_NAME    |
-| `src/config/sections.js` | Section visibility flags |
+| File                 | Purpose                                     |
+| -------------------- | ------------------------------------------- |
+| `src/App.jsx`        | Root with routing                           |
+| `src/main.jsx`       | Entry point                                 |
+| `src/i18n.js`        | i18next configuration                       |
+| `src/config/site.js` | SITE_URL, AUTHOR_NAME, CONTACT_EMAIL, links |
+| `src/index.css`      | Whole design system (terminal / IDE theme)  |
 
 ### Routes
 
-| Path           | Component                          |
-| -------------- | ---------------------------------- |
-| `/`            | Home (Hero, About, Projects, Blog) |
-| `/project/:id` | ProjectDetails                     |
-| `/blog`        | Blog listing                       |
-| `/blog/:id`    | BlogPost                           |
+| Path           | Component                                   |
+| -------------- | ------------------------------------------- |
+| `/`            | Home (Hero, About, Projects, Blog, Contact) |
+| `/project/:id` | ProjectDetails                              |
+| `/blog`        | BlogIndex                                   |
+| `/blog/:id`    | BlogPost                                    |
 
-### Reusable Components
+### Component Layout
 
-| Component       | Location                           | Purpose                        |
-| --------------- | ---------------------------------- | ------------------------------ |
-| `Card`          | `src/components/Card.jsx`          | Unified card for projects/blog |
-| `PageSection`   | `src/components/PageSection.jsx`   | Section wrapper                |
-| `SectionTitle`  | `src/components/SectionTitle.jsx`  | Title with underline           |
-| `BackLink`      | `src/components/BackLink.jsx`      | Navigation back link           |
-| `SocialLinks`   | `src/components/SocialLinks.jsx`   | Social media links             |
-| `SkillsDisplay` | `src/components/SkillsDisplay.jsx` | Skills tags                    |
-| `BlogCard`      | `src/components/BlogCard.jsx`      | Blog card (uses Card)          |
+| Folder                     | Purpose                                                              |
+| -------------------------- | -------------------------------------------------------------------- |
+| `src/components/pages/`    | Route-level pages. **Only pages render `<Seo />`.**                  |
+| `src/components/sections/` | Home sections: Hero, About, Projects, BlogPreview, Contact           |
+| `src/components/layout/`   | Navbar, LanguageSwitch, StatusBar (footer), ErrorBoundary, scroll    |
+| `src/components/ui/`       | Icon (inline SVG), TerminalWindow, Prompt, SectionHeader, Breadcrumb |
+| `src/components/projects/` | ProjectCard                                                          |
+| `src/components/blog/`     | PostList, readingTime                                                |
+| `src/components/Seo.jsx`   | The single place that sets title/meta/canonical/JSON-LD              |
+
+### SEO Rules
+
+- Never put `<Helmet>`/`<Seo>` inside a section - the last one rendered wins and breaks the home canonical.
+- Builds with `VITE_BASE_PATH` other than `/` (dev preview under `/dev/`) are automatically `noindex`.
+- Icons are inline SVG (`ui/Icon.jsx`); do not re-add the Font Awesome CDN.
+
+--------------- | ---------------------------------- | ------------------------------ |
+| `Card` | `src/components/Card.jsx` | Unified card for projects/blog |
+| `PageSection` | `src/components/PageSection.jsx` | Section wrapper |
+| `SectionTitle` | `src/components/SectionTitle.jsx` | Title with underline |
+| `BackLink` | `src/components/BackLink.jsx` | Navigation back link |
+| `SocialLinks` | `src/components/SocialLinks.jsx` | Social media links |
+| `SkillsDisplay` | `src/components/SkillsDisplay.jsx` | Skills tags |
+| `BlogCard` | `src/components/BlogCard.jsx` | Blog card (uses Card) |
 
 ### Reusable Hooks
 
@@ -216,7 +231,8 @@ Location: `src/content/projects/<id>/`
 ## i18n Guidelines
 
 - Language files: `src/locales/en.json`, `src/locales/pl.json`
-- Default language: English
+- Default language: Polish (`fallbackLng: 'pl'`); English via the switcher or `?lng=en`
+- Project translations live in each project JSON under the `pl` key (base fields are English)
 - Add new keys to both files
 - Use dot notation: `section.key`
 
@@ -236,7 +252,6 @@ Location: `src/content/projects/<id>/`
 - **Encoding issues**: Polish characters may have mojibake in old content
 - **SITE_URL**: Single source is `src/config/site.js` - update here first
 - **Content JSON errors**: Typo in `meta.json` may silently break UI
-- **HeroBackground.jsx**: Contains inline classes (known ESLint warning)
 
 ---
 
@@ -244,6 +259,7 @@ Location: `src/content/projects/<id>/`
 
 - Hosting: GitHub Pages
 - Blog posts: in Polish
-- Language detection: `pl*` → Polish, others → English
-- Timeline: code exists but not rendered
-- Contact: mailto placeholder (no form)
+- Language: Polish by default, English via switcher (choice stored in localStorage)
+- Timeline: rendered as `git log --career` in About (`src/config/timeline.json`)
+- Contact: links from `src/config/socialLinks.js`; e-mail shown only when `CONTACT_EMAIL` is set (no form)
+- Design: dark terminal / IDE theme, .NET purple accent (#512BD4), JetBrains Mono + Inter
