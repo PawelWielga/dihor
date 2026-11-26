@@ -46,14 +46,14 @@ npm run generate:sitemap   # Regenerate sitemap.xml
 
 ### Naming Conventions
 
-| Type        | Convention                  | Example                                  |
-| ----------- | --------------------------- | ---------------------------------------- |
-| Components  | PascalCase                  | `BlogCard.jsx`, `PageSection.jsx`        |
-| Hooks       | camelCase with `use` prefix | `useScrollToTop.js`, `useSeoMetadata.js` |
-| Utilities   | camelCase                   | `markdownParser.js`, `useDetailData.js`  |
-| CSS classes | kebab-case                  | `.section-title`, `.card-image`          |
-| Constants   | SCREAMING_SNAKE_CASE        | `SITE_URL`, `AUTHOR_NAME`                |
-| i18n keys   | dot notation, lowercase     | `about.title`, `blog.empty`              |
+| Type        | Convention                  | Example                                 |
+| ----------- | --------------------------- | --------------------------------------- |
+| Components  | PascalCase                  | `PostList.jsx`, `ProjectCard.jsx`       |
+| Hooks       | camelCase with `use` prefix | `useSomething.js`                       |
+| Utilities   | camelCase                   | `markdownParser.js`, `useDetailData.js` |
+| CSS classes | kebab-case                  | `.section-title`, `.card-image`         |
+| Constants   | SCREAMING_SNAKE_CASE        | `SITE_URL`, `AUTHOR_NAME`               |
+| i18n keys   | dot notation, lowercase     | `about.title`, `blog.empty`             |
 
 ### Imports Order
 
@@ -181,25 +181,6 @@ export default ComponentName;
 - Never put `<Helmet>`/`<Seo>` inside a section - the last one rendered wins and breaks the home canonical.
 - Builds with `VITE_BASE_PATH` other than `/` (dev preview under `/dev/`) are automatically `noindex`.
 - Icons are inline SVG (`ui/Icon.jsx`); do not re-add the Font Awesome CDN.
-
---------------- | ---------------------------------- | ------------------------------ |
-| `Card` | `src/components/Card.jsx` | Unified card for projects/blog |
-| `PageSection` | `src/components/PageSection.jsx` | Section wrapper |
-| `SectionTitle` | `src/components/SectionTitle.jsx` | Title with underline |
-| `BackLink` | `src/components/BackLink.jsx` | Navigation back link |
-| `SocialLinks` | `src/components/SocialLinks.jsx` | Social media links |
-| `SkillsDisplay` | `src/components/SkillsDisplay.jsx` | Skills tags |
-| `BlogCard` | `src/components/BlogCard.jsx` | Blog card (uses Card) |
-
-### Reusable Hooks
-
-| Hook                   | Location                            | Purpose                         |
-| ---------------------- | ----------------------------------- | ------------------------------- |
-| `useSeoMetadata`       | `src/hooks/useSeoMetadata.js`       | SEO meta tags                   |
-| `useScrollToTop`       | `src/hooks/useScrollToTop.js`       | Scroll management               |
-| `useScrollAnimation`   | `src/hooks/useScrollAnimation.js`   | IntersectionObserver animations |
-| `useCenteredHighlight` | `src/hooks/useCenteredHighlight.js` | Card highlighting               |
-| `useDetailData`        | `src/hooks/useDetailData.js`        | Data lookup                     |
 
 ---
 
