@@ -1,14 +1,19 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pl">
   <head>
     <meta charset="UTF-8" />
-    <title>404 | Page not found</title>
+    <title>404 | Paweł Wielga</title>
     <meta name="robots" content="noindex,follow" />
     <script>
-      // Preserve the originally requested path for SPA routing
-      sessionStorage.setItem('redirect', location.pathname + location.search + location.hash);
-      // Redirect to the SPA entry. Keep relative root for gh-pages with custom domain.
-      location.replace('/');
+      // GitHub Pages serwuje ten plik dla nieznanych ścieżek SPA. Zapamiętujemy
+      // adres i wracamy do aplikacji, która odtworzy go przez redirect-handler.js.
+      // Podgląd z gałęzi dev żyje pod /dev/, więc tam wracamy do /dev/.
+      (function () {
+        var path = location.pathname + location.search + location.hash;
+        sessionStorage.setItem('redirect', path);
+        var isDevPreview = location.pathname === '/dev' || location.pathname.indexOf('/dev/') === 0;
+        location.replace(isDevPreview ? '/dev/' : '/');
+      })();
     </script>
     <noscript>
       <meta http-equiv="refresh" content="0;url=/" />
