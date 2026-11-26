@@ -1,33 +1,28 @@
 // ZORTRAX
-import zSuite from '../projects/zortrax/zsuite.json';
-import inCloud from '../projects/zortrax/incloud.json';
-import materialCalibration from '../projects/zortrax/materialcalibration.json';
+import zSuite from './zortrax/zsuite.json';
+import inCloud from './zortrax/incloud.json';
+import materialCalibration from './zortrax/materialcalibration.json';
 
 // MBANK
-import mbank from '../projects/mbank/mbank.json';
-import mbankcimonitor from '../projects/mbank/mbankcimonitor.json';
-import jiraapiintegrationtools from '../projects/mbank/jiraapiintegrationtools.json';
+import mbank from './mbank/mbank.json';
+import mbankcimonitor from './mbank/mbankcimonitor.json';
+import jiraapiintegrationtools from './mbank/jiraapiintegrationtools.json';
 
 // HOME-MADE
-import nieMaNudy from '../projects/home/niemanudy.json';
-import showSize from '../projects/home/showsize.json';
-import skincrafter from '../projects/home/skincrafter.json';
-import hacomponents from '../projects/home/hacomponents.json';
+import nieMaNudy from './home/niemanudy.json';
+import showSize from './home/showsize.json';
+import skincrafter from './home/skincrafter.json';
+import hacomponents from './home/hacomponents.json';
 
 import { projectDetailsMap } from '../../content/index.js';
 
 const rawProjects = [
-  // zortrax
   zSuite,
   inCloud,
   materialCalibration,
-
-  // mbank
   mbank,
   mbankcimonitor,
   jiraapiintegrationtools,
-
-  // home-made
   nieMaNudy,
   skincrafter,
   hacomponents,
@@ -35,11 +30,24 @@ const rawProjects = [
 ];
 
 function withDetails(project) {
-  const hasProjectDetails = project.id === 'niemanudy' && Boolean(projectDetailsMap[project.id]);
-
   return {
     ...project,
-    hasDetails: Boolean(project.hasDetails || hasProjectDetails),
+    hasDetails: Boolean(project.hasDetails || projectDetailsMap[project.id]),
+  };
+}
+
+/**
+ * Zwraca pola projektu w danym języku. Tłumaczenia trzymane są w kluczu
+ * odpowiadającym kodowi języka (np. "pl"); domyślne pola są po angielsku.
+ */
+export function localizeProject(project, language) {
+  const lang = String(language || 'pl').slice(0, 2);
+  const translation = (lang !== 'en' && project[lang]) || {};
+  return {
+    ...project,
+    type: translation.type || project.type,
+    title: translation.title || project.title,
+    description: translation.description || project.description,
   };
 }
 

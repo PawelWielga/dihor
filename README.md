@@ -6,7 +6,8 @@ Personal portfolio and blog built with React 19, Vite, React Router, i18next, an
 
 - **Portfolio**: Showcase of projects with categories and details
 - **Blog**: Markdown-based blog with SEO optimization
-- **Multi-language**: English and Polish support
+- **Multi-language**: Polish (default) and English
+- **Terminal / IDE design**: dark theme, .NET purple accent, JetBrains Mono
 - **Responsive**: Mobile-friendly design
 - **SEO optimized**: React Helmet integration for meta tags
 
@@ -17,8 +18,8 @@ Personal portfolio and blog built with React 19, Vite, React Router, i18next, an
 - **React Router** - Routing
 - **i18next** - Internationalization
 - **react-helmet-async** - SEO meta tags
-- **Font Awesome** - Icons
-- **Inter Font** - Typography
+- **Inline SVG icons** - no icon CDN
+- **JetBrains Mono + Inter** - Typography
 
 ## Installation
 
@@ -48,12 +49,14 @@ npm run preview
 
 The project is deployed on GitHub Pages. The build process automatically generates the sitemap.
 
+- `main` → https://pawelwielga.dihor.pl
+- `dev` → https://pawelwielga.dihor.pl/dev/ (preview, `noindex`)
+
 ## Project Structure
 
 ### Configuration
 
-- `src/config/site.js` - Site URL and author information
-- `src/config/sections.js` - Section visibility configuration
+- `src/config/site.js` - Site URL, author information, contact e-mail and profile links
 - `src/config/skills.json` - Skills data
 - `src/config/timeline.json` - Timeline data
 
@@ -66,13 +69,14 @@ The project is deployed on GitHub Pages. The build process automatically generat
 
 ### Components
 
-- `src/components/` - Reusable UI components
-- `src/components/projects/` - Project-related components
+- `src/components/pages/` - Route pages (the only place that sets SEO meta)
+- `src/components/sections/` - Home page sections
+- `src/components/layout/` - Navbar, status-bar footer, helpers
+- `src/components/ui/` - Small building blocks (icons, terminal window, headers)
 
 ### Styles
 
 - `src/index.css` - Main styles with CSS variables
-- `src/App.css` - App-specific styles (currently empty)
 
 ## Content Management
 
@@ -85,9 +89,10 @@ The project is deployed on GitHub Pages. The build process automatically generat
 
 ### Adding a Project
 
-1. Create a new JSON file in `src/data/projects/` or `src/data/projects/home/`
-2. Add the project data following the existing structure
+1. Create a new JSON file in `src/data/projects/<group>/`
+2. Add the project data following the existing structure (English fields + optional `pl` translation)
 3. Add to `src/data/projects/index.js` to make it visible
+4. Optional: add `src/content/projects/<id>/index.md` + `meta.json` for a details page
 
 ## SEO
 

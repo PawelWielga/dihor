@@ -20,15 +20,14 @@
   - `src/components/Timeline.jsx` importuje `../timeline.json`, a plik jest w `src/config/timeline.json`
   - Nawet jeśli sekcja jest chwilowo ukryta, kod powinien być poprawny
 
-
-- [ ] Dokończyć naprawę kodowania UTF-8 w całym repo (mojibake nadal występuje)
+- [x] Dokończyć naprawę kodowania UTF-8 w całym repo (mojibake nadal występuje)
   - błąd prawdopodobnie wynikła z kodowania w powershell. wdrożyłem rozwiązanie które opisałe w 'blogpost-powershell.md'
   - przed jakakimikolwiek zamianami sprawdź czy problem nadal występuje i czy nie mamy w kodzie jakich innych obejść którymi próbowaliśmy to wczesniej naprawić, a teraz po wprowadzeniu zmian z blogposta już nie sa już potrzebne, jeżeli tak to je usuń
   - Dotyczy m.in. `src/locales/*.json`, `src/content/**/*.md`, `src/config/site.js`, `src/index.css`
   - Objawy: `PaweĹ‚`, `Ä…`, `â€”`, `â€˘` w treściach i stylach
   - Cel: spójny UTF-8 + szybka walidacja (np. skrypt wykrywający typowe sekwencje mojibake)
 
-- [ ] Zmiana sekcji hero
+- [x] Zmiana sekcji hero
   - po czesci już wykonana
   - usunięcie zdjecia profilowego
   - zmiana tła na to z 'new-hero-background.html'
@@ -41,7 +40,7 @@
   - Nadal hardcoded: `index.html`, `public/robots.txt`, `public/CNAME`
   - Cel: mieć jasno opisany single source of truth i proces aktualizacji domeny
 
-- [ ] Usunąć/uspójnić odwołanie do nieistniejącego manifestu
+- [x] Usunąć/uspójnić odwołanie do nieistniejącego manifestu
   - `index.html` zawiera `<link rel="manifest" href="/manifest.webmanifest" />`
   - Obecnie `public/manifest.webmanifest` nie istnieje
   - Opcje:
@@ -51,7 +50,7 @@
 - [x] Zaktualizować `README.md` (teraz to domyślny template Vite)
   - Dodać realny opis projektu, komendy, deploy (GitHub Pages), strukturę danych blog/projects
 
-- [ ] Ujednolicić i18n dla głównych elementów UI
+- [x] Ujednolicić i18n dla głównych elementów UI
   - Zostały hardcoded fragmenty (np. część alt/title/etykiet, elementy nawigacji/komunikatów technicznych)
   - Blog ma pozostać po polsku (zgodnie z decyzją), ale UI powinno być konsekwentnie tłumaczalne
 
@@ -65,33 +64,44 @@
   - Sprawdzać też konflikty: duplikaty wpisów i osierocone assety deklarowane w `meta.json`
   - Cel: szybki fail przy literówkach w content-as-code
 
-- [ ] Uspójnić nawigację do sekcji `/#home`, `/#about`, `/#projects`, `/#blog`, `/#contact`
+- [x] Uspójnić nawigację do sekcji `/#home`, `/#about`, `/#projects`, `/#blog`, `/#contact`
   - Obecnie linki w `Navbar` są hash-based, ale brak jednego kontrolowanego mechanizmu scrollowania do anchorów
   - Cel: przewidywalne przejścia (desktop/mobile, wejście z podstron, odświeżenie)
 
 ## P2 (niski priorytet / porządki)
 
-- [ ] Usunąć pusty `src/App.css` albo zacząć go realnie używać
+- [x] Usunąć pusty `src/App.css` albo zacząć go realnie używać
   - Aktualnie importowany w `src/App.jsx`, ale plik jest pusty
 
-- [ ] Zweryfikować sens istnienia pliku roboczego `new-hero-background.html`
+- [x] Zweryfikować sens istnienia pliku roboczego `new-hero-background.html`
   - Jeśli to artefakt eksperymentu, przenieść do `docs/` albo usunąć
 
-- [ ] Uporządkować UX scrollowania
+- [x] Uporządkować UX scrollowania
   - Mamy kilka mechanizmów przewijania naraz (`ScrollToTopOnNavigate`, `ScrollToTop`, dodatkowe `window.scrollTo` w `BlogPost`)
   - Warto zostawić jeden spójny mechanizm nawigacyjny
 
-- [ ] Uspójnić copy i daty stałe
+- [x] Uspójnić copy i daty stałe
   - `Footer` ma statyczny rok `2025`
   - Dobrze przejść na rok dynamiczny
 
-- [ ] Przenieść style inline z komponentów do CSS
+- [x] Przenieść style inline z komponentów do CSS
   - Dotyczy m.in. `Blog.jsx`, `BlogPost.jsx`, `ProjectDetails.jsx`
   - Cel: jeden styl systemowy (łatwiejsze utrzymanie, theming, porządek)
 
-- [ ] Uspójnić a11y/i18n dla etykiet pomocniczych
+- [x] Uspójnić a11y/i18n dla etykiet pomocniczych
   - Część `aria-label` i `title` jest hardcoded po angielsku i poza i18n
   - `Navbar` ma pusty element `.logo` z `aria-label`, który nie wnosi treści
   - Cel: semantyka i dostępność bez “martwych” elementów
 
+## Redesign (gałąź dev, 2026-11)
 
+- [x] Nowy wygląd: terminal / IDE, fiolet .NET, JetBrains Mono
+- [x] SEO: jeden `<Seo />` na stronę (naprawiony canonical/tytuł strony głównej), strony projektów w sitemapie
+- [x] `/dev/` z `noindex` i `Disallow: /dev/` w robots.txt
+- [x] Polski jako język domyślny, `lang` dokumentu zgodny z wybranym językiem
+- [x] Miniatury wpisów skompresowane (PNG 1,5 MB → JPG ~150 KB), nowy obrazek OG
+- [x] Font Awesome z CDN zastąpiony ikonami SVG
+- [ ] Uzupełnić `CONTACT_EMAIL` w `src/config/site.js` (pusty = ikona maila ukryta)
+- [ ] Prerender stron (np. React Router 7 `prerender` lub vite-react-ssg), żeby podstrony nie zwracały HTTP 404 i miały podglądy linków
+- [ ] Sprawdzić link `productUrl` w `hacomponents.json` (repo `dihor-ha-components` może nie istnieć)
+- [ ] Rozważyć dodanie projektów open source: Dihor.GameKit, dihor-glass-cards, dihor-ha-background

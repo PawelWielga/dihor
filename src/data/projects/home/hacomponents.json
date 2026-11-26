@@ -4,25 +4,12 @@
   "type": "Web Component Library",
   "title": "Custom Home Assistant Web Components",
   "description": "A set of TypeScript-based Web Components for Home Assistant integration, bundled with Rollup and distributed via HACS.",
-  "tech": [
-    "TypeScript",
-    "JavaScript",
-    "Rollup",
-    "HACS",
-    "GitHub Actions"
-  ],
-  "links": [
-    {
-      "label": "Home Assistant",
-      "icon": "fas fa-home"
-    },
-    {
-      "label": "HACS",
-      "icon": "fas fa-puzzle-piece"
-    }
-  ],
+  "tech": ["TypeScript", "JavaScript", "Rollup", "HACS", "GitHub Actions"],
   "productUrl": "https://pawelwielga.github.io/dihor-ha-components/",
-  "productLabel": "Przejdź do produktu",
-  "productIcon": "fas fa-external-link-alt",
-  "hasDetails": true
+  "hasDetails": true,
+  "pl": {
+    "type": "Biblioteka Web Components",
+    "title": "Własne komponenty dla Home Assistant",
+    "description": "Zestaw Web Components w TypeScript dla Home Assistant, budowany Rollupem i dystrybuowany przez HACS."
+  }
 }

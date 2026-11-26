@@ -1,79 +1,104 @@
 {
   "nav": {
-    "home": "Home",
-    "about": "About",
-    "projects": "Projects",
-    "blog": "Blog",
-    "contact": "Contact"
-  },
-  "home": {
-    "seoDescription": "Welcome to the portfolio and blog of Paweł Wielga - .NET Developer & Software Engineer."
+    "about": "about",
+    "projects": "projects",
+    "blog": "blog",
+    "contact": "contact",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "language": "Site language",
+    "skip": "Skip to content",
+    "home": "Home"
   },
   "hero": {
-    "tagline": "Building powerful .NET solutions",
-    "subtitle": "Software Engineer with over 8 years of experience in .NET technologies. Specialized in desktop, web, and mobile applications for industrial environments, banking, and consumer solutions.",
-    "viewWork": "View My Work",
-    "getInTouch": "Get In Touch",
-    "underConstruction": "Under construction - some content is just a placeholder.",
-    "statsLabel": "Professional highlights",
-    "stats": {
-      "experience": {
-        "value": "8+",
-        "label": "years in .NET"
-      },
-      "focus": {
-        "value": "Desktop / Web / Mobile",
-        "label": "application delivery"
-      },
-      "domains": {
-        "value": "Industry / Banking / Consumer",
-        "label": "product domains"
-      }
-    }
+    "badge": "currently: APN Promise",
+    "role": ".NET Developer & Software Engineer",
+    "lead": "For over {{years}} years I have been building desktop, web and mobile applications in .NET - for 3D printing, banking and the public sector. I care about clean code, thoughtful architecture and solid refactoring.",
+    "ctaProjects": "./projects",
+    "ctaContact": "./contact",
+    "terminalTitle": "pawel@dihor: ~",
+    "whoamiOut": "Paweł Wielga - .NET Developer",
+    "profileCmd": "cat ./profile.txt",
+    "profileOut1_one": "{{count}}+ year in .NET · desktop / web / mobile",
+    "profileOut1_other": "{{count}}+ years in .NET · desktop / web / mobile",
+    "profileOut2": "C# · WPF · Blazor · ASP.NET · Angular · SQL",
+    "lsCmd": "ls ./experience",
+    "statusCmd": "git status",
+    "statusOut": "On branch main - nothing to commit, working tree clean"
   },
   "about": {
-    "title": "About Me",
-    "subtitle": ".NET Developer",
-    "paragraph1": "I am a .NET Developer with over 8 years of experience designing and building desktop, web, and mobile applications. I have worked on complex systems for industry, banking, the public sector, and consumer applications.",
-    "paragraph2": "In my work, I put strong emphasis on code quality, clear architecture, and application performance. I enjoy analyzing existing systems, organizing code, simplifying solutions, and refactoring them so they are easier to maintain and develop further.",
-    "paragraph3": "I developed my experience at Zortrax S.A., where I created software for the 3D printing industry, including the Z-SUITE and Zortrax inCloud platforms. Later, in cooperation with 7N, I delivered projects for mBank. That stage ended in June 2025. Since July 2025 I have been working at APN Promise, developing software offered by the company and co-creating solutions for the public sector.",
-    "commercialSkills": "Commercial",
-    "homeSkills": "Home-made Projects",
-    "seoDescription": "About Paweł Wielga - experienced .NET Developer working on desktop, web and mobile applications."
+    "title": "About",
+    "comment": "// README.md",
+    "readmeTitle": "Hi, I'm Paweł",
+    "paragraph1": "I am a .NET Developer with over {{years}} years of experience designing and building desktop, web and mobile applications. I have worked on complex systems for manufacturing, banking and the public sector, as well as on consumer apps.",
+    "paragraph2": "I put a strong emphasis on code quality, clear architecture and application performance. I enjoy analysing existing systems, cleaning up code, simplifying solutions and refactoring them so they are easier to maintain and extend.",
+    "paragraph3": "I gained my experience at Zortrax S.A., building software for the 3D printing industry, including Z-SUITE and Zortrax inCloud. Then, together with 7N, I delivered projects for mBank. Since July 2025 I have been working at APN Promise, developing the company's software and co-creating solutions for the public sector.",
+    "gitlogTitle": "git log --career",
+    "stackTitle": "stack.json",
+    "tabCommercial": "commercial",
+    "tabHome": "after hours",
+    "present": "present"
   },
   "projects": {
     "title": "Projects",
-    "commercial": "Commercial Projects",
-    "home": "Home Projects",
-    "actions": {
-      "details": "Project details",
-      "product": "Go to product"
-    },
-    "seoDescription": "Selected commercial and home projects by Paweł Wielga (.NET, React, DevOps, HomeLab)."
+    "comment": "// ls -la ./projects",
+    "filterAll": "all",
+    "filterCommercial": "commercial",
+    "filterHome": "home",
+    "details": "details",
+    "product": "open",
+    "homeDir": "home",
+    "empty": "No projects in this category."
   },
   "blog": {
-    "back": "Back to blog",
-    "latest": "Latest posts",
-    "readMore": "Read more",
+    "title": "Blog",
+    "comment": "// notes from work and the homelab",
+    "note": "// Personal notes, written in Polish, based on my own experience and continuous learning.",
+    "all": "all posts",
+    "back": "cd ../blog",
+    "latest": "Other posts",
     "empty": "No posts yet. Check back soon.",
-    "seoDescription": "Articles and notes by Paweł Wielga on software engineering, .NET, DevOps, and home-lab."
+    "readingTime": "{{count}} min read",
+    "seoDescription": "Articles and notes by Paweł Wielga on software engineering, .NET, DevOps and homelab."
+  },
+  "contact": {
+    "sectionTitle": "Contact",
+    "title": "Let's build",
+    "titleAccent": "something solid.",
+    "lead": "Have a project, a question, or just want to talk .NET? LinkedIn is the fastest way to reach me.",
+    "terminalTitle": "contact.sh",
+    "cmd": "./contact.sh --list"
   },
   "footer": {
-    "cta": "Let's Build Something Solid Together",
-    "summary": "Experienced in industrial, banking, and consumer applications. I help deliver thoughtful .NET solutions that are clear, stable, and ready to evolve.",
-    "getInTouch": "Get In Touch"
+    "rights": "Paweł Wielga",
+    "built": "React + Vite"
+  },
+  "home": {
+    "seoDescription": "Portfolio and blog of Paweł Wielga - .NET Developer with {{years}}+ years of experience in desktop, web and mobile applications."
   },
   "projectDetails": {
-    "backToHome": "Back to home",
-    "backToProjects": "Back to projects",
-    "notFound": "Project not found"
-  },
-  "notFound": {
-    "message": "Oops! The page you're looking for doesn't exist.",
-    "goHome": "Go to Homepage"
+    "back": "cd ../projects",
+    "notFound": "Project not found",
+    "notFoundMessage": "The project you are looking for does not exist.",
+    "stack": "Stack",
+    "openProduct": "Open product"
   },
   "blogPost": {
-    "notFound": "Blog Post Not Found",
-    "notFoundMessage": "The blog post you're looking for doesn't exist."
-  }
+    "notFound": "Post not found",
+    "notFoundMessage": "The post you are looking for does not exist."
+  },
+  "notFound": {
+    "title": "404",
+    "error": "No such file or directory",
+    "message": "This page does not exist or has been moved.",
+    "goHome": "cd ~",
+    "goBlog": "cd ~/blog",
+    "seoDescription": "Page not found."
+  },
+  "error": {
+    "title": "Something went wrong",
+    "message": "An unexpected error occurred. Try refreshing the page.",
+    "goHome": "cd ~"
+  },
+  "scrollTop": "Scroll to top"
 }

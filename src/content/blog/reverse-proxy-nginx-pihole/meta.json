@@ -5,5 +5,6 @@
   "date": "2025-06-14",
   "dateISO": "2025-06-14",
   "tags": ["reverse-proxy", "nginx", "docker", "pi-hole", "self-hosting", "debian", "dns"],
-  "thumbnail": "thumbnail.png"
+  "thumbnail": "thumbnail.jpg",
+  "excerpt": "Lokalne adresy jak http://tc.local zamiast portów w pasku adresu. Reverse proxy z Nginx w Dockerze, wspólna sieć dla kontenerów i rekordy DNS w Pi-hole - krok po kroku, z diagnostyką."
 }
