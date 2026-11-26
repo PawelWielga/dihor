@@ -13,13 +13,14 @@
   "hero": {
     "badge": "currently: APN Promise",
     "role": ".NET Developer & Software Engineer",
-    "lead": "For over 8 years I have been building desktop, web and mobile applications in .NET - for 3D printing, banking and the public sector. I care about clean code, thoughtful architecture and solid refactoring.",
+    "lead": "For over {{years}} years I have been building desktop, web and mobile applications in .NET - for 3D printing, banking and the public sector. I care about clean code, thoughtful architecture and solid refactoring.",
     "ctaProjects": "./projects",
     "ctaContact": "./contact",
     "terminalTitle": "pawel@dihor: ~",
     "whoamiOut": "Paweł Wielga - .NET Developer",
     "profileCmd": "cat ./profile.txt",
-    "profileOut1": "8+ years in .NET · desktop / web / mobile",
+    "profileOut1_one": "{{count}}+ year in .NET · desktop / web / mobile",
+    "profileOut1_other": "{{count}}+ years in .NET · desktop / web / mobile",
     "profileOut2": "C# · WPF · Blazor · ASP.NET · Angular · SQL",
     "lsCmd": "ls ./experience",
     "statusCmd": "git status",
@@ -29,7 +30,7 @@
     "title": "About",
     "comment": "// README.md",
     "readmeTitle": "Hi, I'm Paweł",
-    "paragraph1": "I am a .NET Developer with over 8 years of experience designing and building desktop, web and mobile applications. I have worked on complex systems for manufacturing, banking and the public sector, as well as on consumer apps.",
+    "paragraph1": "I am a .NET Developer with over {{years}} years of experience designing and building desktop, web and mobile applications. I have worked on complex systems for manufacturing, banking and the public sector, as well as on consumer apps.",
     "paragraph2": "I put a strong emphasis on code quality, clear architecture and application performance. I enjoy analysing existing systems, cleaning up code, simplifying solutions and refactoring them so they are easier to maintain and extend.",
     "paragraph3": "I gained my experience at Zortrax S.A., building software for the 3D printing industry, including Z-SUITE and Zortrax inCloud. Then, together with 7N, I delivered projects for mBank. Since July 2025 I have been working at APN Promise, developing the company's software and co-creating solutions for the public sector.",
     "gitlogTitle": "git log --career",
@@ -73,7 +74,7 @@
     "built": "React + Vite"
   },
   "home": {
-    "seoDescription": "Portfolio and blog of Paweł Wielga - .NET Developer with 8+ years of experience in desktop, web and mobile applications."
+    "seoDescription": "Portfolio and blog of Paweł Wielga - .NET Developer with {{years}}+ years of experience in desktop, web and mobile applications."
   },
   "projectDetails": {
     "back": "cd ../projects",

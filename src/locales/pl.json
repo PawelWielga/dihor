@@ -13,13 +13,16 @@
   "hero": {
     "badge": "obecnie: APN Promise",
     "role": ".NET Developer & Software Engineer",
-    "lead": "Od ponad 8 lat tworzę aplikacje desktopowe, webowe i mobilne w .NET - dla druku 3D, bankowości i sektora publicznego. Lubię czysty kod, przemyślaną architekturę i porządne refaktoryzacje.",
+    "lead": "Od ponad {{years}} lat tworzę aplikacje desktopowe, webowe i mobilne w .NET - dla druku 3D, bankowości i sektora publicznego. Lubię czysty kod, przemyślaną architekturę i porządne refaktoryzacje.",
     "ctaProjects": "./projekty",
     "ctaContact": "./kontakt",
     "terminalTitle": "pawel@dihor: ~",
     "whoamiOut": "Paweł Wielga - .NET Developer",
     "profileCmd": "cat ./profil.txt",
-    "profileOut1": "8+ lat w .NET · desktop / web / mobile",
+    "profileOut1_one": "{{count}}+ rok w .NET · desktop / web / mobile",
+    "profileOut1_few": "{{count}}+ lata w .NET · desktop / web / mobile",
+    "profileOut1_many": "{{count}}+ lat w .NET · desktop / web / mobile",
+    "profileOut1_other": "{{count}}+ lat w .NET · desktop / web / mobile",
     "profileOut2": "C# · WPF · Blazor · ASP.NET · Angular · SQL",
     "lsCmd": "ls ./doswiadczenie",
     "statusCmd": "git status",
@@ -29,7 +32,7 @@
     "title": "O mnie",
     "comment": "// README.md",
     "readmeTitle": "Cześć, jestem Paweł",
-    "paragraph1": "Jestem .NET Developerem z ponad 8-letnim doświadczeniem w projektowaniu i tworzeniu aplikacji desktopowych, webowych oraz mobilnych. Pracowałem przy złożonych systemach dla przemysłu, bankowości, sektora publicznego oraz przy aplikacjach konsumenckich.",
+    "paragraph1": "Jestem .NET Developerem z ponad {{years}}-letnim doświadczeniem w projektowaniu i tworzeniu aplikacji desktopowych, webowych oraz mobilnych. Pracowałem przy złożonych systemach dla przemysłu, bankowości, sektora publicznego oraz przy aplikacjach konsumenckich.",
     "paragraph2": "W pracy dużą wagę przykładam do jakości kodu, czytelnej architektury i wydajności aplikacji. Lubię analizować istniejące systemy, porządkować kod, upraszczać rozwiązania i refaktoryzować je tak, aby były łatwiejsze w utrzymaniu oraz dalszym rozwoju.",
     "paragraph3": "Doświadczenie zdobywałem m.in. w Zortrax S.A., gdzie tworzyłem oprogramowanie dla branży druku 3D, w tym Z-SUITE i Zortrax inCloud. Następnie, we współpracy z 7N, realizowałem projekty dla mBanku. Od lipca 2025 pracuję w APN Promise, rozwijając oprogramowanie firmy i współtworząc rozwiązania dla sektora publicznego.",
     "gitlogTitle": "git log --career",
@@ -73,7 +76,7 @@
     "built": "React + Vite"
   },
   "home": {
-    "seoDescription": "Portfolio i blog Pawła Wielgi - .NET Developera z ponad 8-letnim doświadczeniem w aplikacjach desktopowych, webowych i mobilnych."
+    "seoDescription": "Portfolio i blog Pawła Wielgi - .NET Developera z ponad {{years}}-letnim doświadczeniem w aplikacjach desktopowych, webowych i mobilnych."
   },
   "projectDetails": {
     "back": "cd ../projekty",

@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import Icon from '../ui/Icon.jsx';
 import SectionHeader from '../ui/SectionHeader.jsx';
+import { getExperienceYears } from '../../config/experience.js';
 import skills from '../../config/skills.json';
 import timeline from '../../config/timeline.json';
 
@@ -47,7 +48,7 @@ function About() {
                 </span>
                 {t('about.readmeTitle')}
               </h3>
-              <p>{t('about.paragraph1')}</p>
+              <p>{t('about.paragraph1', { years: getExperienceYears() })}</p>
               <p>{t('about.paragraph2')}</p>
               <p>{t('about.paragraph3')}</p>
             </div>

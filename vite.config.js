@@ -2,6 +2,7 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { fileURLToPath, URL } from 'node:url';
 import viteImagemin from 'vite-plugin-imagemin';
+import { getExperienceYears } from './src/config/experience.js';
 
 const base = process.env.VITE_BASE_PATH || '/';
 const isPreviewBuild = base !== '/';
@@ -23,11 +24,23 @@ function noIndexPreview() {
   };
 }
 
+// Statyczny index.html (widziany przez boty bez JS) dostaje liczbę lat
+// doświadczenia wyliczoną w momencie builda.
+function experienceYears() {
+  return {
+    name: 'experience-years',
+    transformIndexHtml(html) {
+      return html.replaceAll('__EXPERIENCE_YEARS__', String(getExperienceYears()));
+    },
+  };
+}
+
 export default defineConfig({
   base,
   plugins: [
     react(),
     noIndexPreview(),
+    experienceYears(),
     viteImagemin({
       gifsicle: { optimizationLevel: 7, interlaced: false },
       optipng: { optimizationLevel: 7 },

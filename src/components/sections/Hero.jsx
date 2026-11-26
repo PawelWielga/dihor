@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import Icon from '../ui/Icon.jsx';
 import Prompt from '../ui/Prompt.jsx';
 import TerminalWindow from '../ui/TerminalWindow.jsx';
+import { getExperienceYears } from '../../config/experience.js';
 import { socialLinks } from '../../config/socialLinks.js';
 
 const TYPE_SPEED = 0.045; // s na znak
@@ -31,6 +32,7 @@ function buildTimeline(steps) {
 
 function Hero() {
   const { t } = useTranslation();
+  const years = getExperienceYears();
 
   const steps = buildTimeline([
     { id: 'whoami', cmd: 'whoami', out: [<span key="o">{t('hero.whoamiOut')}</span>] },
@@ -38,7 +40,7 @@ function Hero() {
       id: 'profile',
       cmd: t('hero.profileCmd'),
       out: [
-        <span key="a">{t('hero.profileOut1')}</span>,
+        <span key="a">{t('hero.profileOut1', { count: years })}</span>,
         <span key="b" className="term-muted">
           {t('hero.profileOut2')}
         </span>,
@@ -87,7 +89,7 @@ function Hero() {
             </span>
             {t('hero.role')}
           </p>
-          <p className="hero-lead">{t('hero.lead')}</p>
+          <p className="hero-lead">{t('hero.lead', { years })}</p>
 
           <div className="hero-actions">
             <Link to="/#projects" className="btn btn-primary">

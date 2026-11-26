@@ -5,6 +5,7 @@ import BlogPreview from '../sections/BlogPreview.jsx';
 import Contact from '../sections/Contact.jsx';
 import Hero from '../sections/Hero.jsx';
 import Projects from '../sections/Projects.jsx';
+import { getExperienceYears } from '../../config/experience.js';
 import { AUTHOR_NAME, AUTHOR_ROLE, GITHUB_URL, LINKEDIN_URL, SITE_URL } from '../../config/site.js';
 
 function Home() {
@@ -29,7 +30,11 @@ function Home() {
 
   return (
     <>
-      <Seo description={t('home.seoDescription')} path="/" jsonLd={jsonLd} />
+      <Seo
+        description={t('home.seoDescription', { years: getExperienceYears() })}
+        path="/"
+        jsonLd={jsonLd}
+      />
       <Hero />
       <About />
       <Projects />
